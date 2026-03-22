@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Money Manager</string>
+
+    <!-- Home -->
+    <string name="home_income">Income</string>
+    <string name="home_expense">Expense</string>
+    <string name="home_recent_transactions">Recent Transactions</string>
+    <string name="home_no_transactions">No transactions yet</string>
+    <string name="home_add_transaction">Add Transaction</string>
+    <string name="home_select_type">Select transaction type</string>
+
+    <!-- Filter -->
+    <string name="filter_title">Filter</string>
+    <string name="filter_from_any">From date (any)</string>
+    <string name="filter_to_any">To date (any)</string>
+    <string name="filter_from_selected">From: %1$s</string>
+    <string name="filter_to_selected">To: %1$s</string>
+    <string name="filter_all_currencies">All currencies</string>
+    <string name="filter_reset">Reset</string>
+    <string name="filter_apply">Apply</string>
+    <string name="filter_label_hint">Label (optional)</string>
+    <string name="filter_currency">Currency</string>
+
+    <!-- Add Transaction -->
+    <string name="add_income">Add Income</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="field_title">Title *</string>
+    <string name="field_label_category">Label / Category</string>
+    <string name="field_amount">Amount *</string>
+    <string name="field_currency">Currency</string>
+    <string name="field_date">Date: %1$s</string>
+
+    <!-- Buttons -->
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Currencies -->
+    <string name="currencies_title">Currencies</string>
+    <string name="currencies_empty">No currencies yet. Tap + to add one.</string>
+    <string name="add_currency">Add Currency</string>
+    <string name="edit_currency">Edit Currency</string>
+    <string name="currency_code_hint">Code (e.g. USD)</string>
+    <string name="currency_name_hint">Name (e.g. US Dollar)</string>
+    <string name="currency_rate_hint">Rate to UZS (e.g. 12700)</string>
+    <string name="currency_rate_label">1 %1$s = %2$s UZS</string>
+
+    <!-- Total Details -->
+    <string name="income_details">Income Details</string>
+    <string name="expense_details">Expense Details</string>
+    <string name="total_income">Total Income</string>
+    <string name="total_expense">Total Expense</string>
+    <string name="transaction_count">%1$d transaction(s)</string>
+    <string name="no_transactions_found">No transactions found</string>
+
+    <!-- Drawer -->
+    <string name="drawer_currencies">Currencies</string>
+    <string name="drawer_language">Language</string>
+    <string name="drawer_language_en">English</string>
+    <string name="drawer_language_uz">Uzbek</string>
+    <string name="drawer_theme">Theme</string>
+    <string name="drawer_theme_system">System</string>
+    <string name="drawer_theme_light">Light</string>
+    <string name="drawer_theme_dark">Dark</string>
+
+    <!-- Expense Labels -->
+    <string name="label_food">Food</string>
+    <string name="label_transport">Transport</string>
+    <string name="label_entertainment">Entertainment</string>
+    <string name="label_health">Health</string>
+    <string name="label_shopping">Shopping</string>
+    <string name="label_dining">Dining</string>
+    <string name="label_utilities">Utilities</string>
+    <string name="label_other">Other</string>
+
+    <!-- Income Labels -->
+    <string name="label_salary">Salary</string>
+    <string name="label_freelance">Freelance</string>
+    <string name="label_business">Business</string>
+    <string name="label_investment">Investment</string>
+    <string name="label_gift">Gift</string>
+    <string name="label_bonus">Bonus</string>
+    <string name="label_rental">Rental</string>
+
+    <string name="uzs">UZS</string>
+    <string name="error_cannot_delete_uzs">UZS cannot be deleted — it is the base currency</string>
+</resources>

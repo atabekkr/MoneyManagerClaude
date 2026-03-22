@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pul menejeri</string>
+
+    <!-- Home -->
+    <string name="home_income">Kirim</string>
+    <string name="home_expense">Chiqim</string>
+    <string name="home_recent_transactions">So\'nggi tranzaksiyalar</string>
+    <string name="home_no_transactions">Hozircha tranzaksiya yo\'q</string>
+    <string name="home_add_transaction">Tranzaksiya qo\'shish</string>
+    <string name="home_select_type">Tranzaksiya turini tanlang</string>
+
+    <!-- Filter -->
+    <string name="filter_title">Filtr</string>
+    <string name="filter_from_any">Boshlanish sanasi (barchasi)</string>
+    <string name="filter_to_any">Tugash sanasi (barchasi)</string>
+    <string name="filter_from_selected">Dan: %1$s</string>
+    <string name="filter_to_selected">Gacha: %1$s</string>
+    <string name="filter_all_currencies">Barcha valyutalar</string>
+    <string name="filter_reset">Tozalash</string>
+    <string name="filter_apply">Qo\'llash</string>
+    <string name="filter_label_hint">Yorliq (ixtiyoriy)</string>
+    <string name="filter_currency">Valyuta</string>
+
+    <!-- Add Transaction -->
+    <string name="add_income">Kirim qo\'shish</string>
+    <string name="add_expense">Chiqim qo\'shish</string>
+    <string name="field_title">Sarlavha *</string>
+    <string name="field_label_category">Yorliq / Kategoriya</string>
+    <string name="field_amount">Miqdor *</string>
+    <string name="field_currency">Valyuta</string>
+    <string name="field_date">Sana: %1$s</string>
+
+    <!-- Buttons -->
+    <string name="btn_save">Saqlash</string>
+    <string name="btn_cancel">Bekor qilish</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Currencies -->
+    <string name="currencies_title">Valyutalar</string>
+    <string name="currencies_empty">Hozircha valyuta yo\'q. + tugmasini bosing.</string>
+    <string name="add_currency">Valyuta qo\'shish</string>
+    <string name="edit_currency">Valyutani tahrirlash</string>
+    <string name="currency_code_hint">Kod (mas. USD)</string>
+    <string name="currency_name_hint">Nomi (mas. AQSH dollari)</string>
+    <string name="currency_rate_hint">UZS kursi (mas. 12700)</string>
+    <string name="currency_rate_label">1 %1$s = %2$s UZS</string>
+
+    <!-- Total Details -->
+    <string name="income_details">Kirim tafsilotlari</string>
+    <string name="expense_details">Chiqim tafsilotlari</string>
+    <string name="total_income">Jami kirim</string>
+    <string name="total_expense">Jami chiqim</string>
+    <string name="transaction_count">%1$d tranzaksiya</string>
+    <string name="no_transactions_found">Tranzaksiyalar topilmadi</string>
+
+    <!-- Drawer -->
+    <string name="drawer_currencies">Valyutalar</string>
+    <string name="drawer_language">Til</string>
+    <string name="drawer_language_en">Inglizcha</string>
+    <string name="drawer_language_uz">O\'zbekcha</string>
+    <string name="drawer_theme">Mavzu</string>
+    <string name="drawer_theme_system">Tizim</string>
+    <string name="drawer_theme_light">Kunduzgi</string>
+    <string name="drawer_theme_dark">Tungi</string>
+
+    <!-- Expense Labels -->
+    <string name="label_food">Oziq-ovqat</string>
+    <string name="label_transport">Transport</string>
+    <string name="label_entertainment">Ko\'ngil ochish</string>
+    <string name="label_health">Salomatlik</string>
+    <string name="label_shopping">Xarid</string>
+    <string name="label_dining">Restoran</string>
+    <string name="label_utilities">Kommunal</string>
+    <string name="label_other">Boshqa</string>
+
+    <!-- Income Labels -->
+    <string name="label_salary">Maosh</string>
+    <string name="label_freelance">Frilanser</string>
+    <string name="label_business">Biznes</string>
+    <string name="label_investment">Investitsiya</string>
+    <string name="label_gift">Sovg\'a</string>
+    <string name="label_bonus">Bonus</string>
+    <string name="label_rental">Ijara</string>
+
+    <string name="uzs">UZS</string>
+    <string name="error_cannot_delete_uzs">UZS asosiy valyuta sifatida o\'chirib bo\'lmaydi</string>
+</resources>
